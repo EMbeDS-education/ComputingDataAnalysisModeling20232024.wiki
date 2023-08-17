@@ -1,4 +1,4 @@
-This website collects materials from courses on _Computing, Data Analysis ans Modeling for the Social Sciences_ offered at the Sant'Anna School of Advanced Studies for the academic year 2023/2024
+This website collects materials from courses on __*Computing, Data Analysis and Modeling* for the Social Sciences__ offered at the Sant'Anna School of Advanced Studies for the academic year 2023/2024
 
 These courses provide skills and notions critical for the research promoted by [L'EMbeDS](https://www.santannapisa.it/en/department-excellence/embeds).
 
