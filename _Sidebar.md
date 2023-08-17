@@ -5,7 +5,7 @@
 
 
 ## Course-specific
-### [SIS](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/wiki/SISS)
+### [SISS](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/wiki/SISS)
 * [Slides, code and other material](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/wiki/SISS-Slides,-code-and-other-material)
 ### [DMPD](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/wiki/DMPD)
 * [Slides, code and other material](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/wiki/DMPD-Slides,-code-and-other-material)
