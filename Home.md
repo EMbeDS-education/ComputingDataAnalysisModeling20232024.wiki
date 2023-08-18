@@ -9,7 +9,7 @@ Target audience:
 You can click on the links below, or use the ones in the right-sidebar
 - [SISS: Statistical Inference for the Social Sciences](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/wiki/SISS)
 - [DMPD: Dynamic models for panel data](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/wiki/DMPD)
-- [PDAI: Programming, Data Analytics and AI](https://github.com/EMbeDS-education/StatsAndComputing20223024/wiki/PDAI)
+- [PDAI: Programming, Data Analytics and AI](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/wiki/PDAI)
 - [SLLD: Statistical Learning and Large Data](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/wiki/SLLD)
 
 
