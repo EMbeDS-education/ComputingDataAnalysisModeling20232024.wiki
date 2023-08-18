@@ -15,9 +15,9 @@ The general calendar of the courses __is provided below__ (or will be made avail
 
 # Tentative preliminary schedule
 
-## __AS__
+## __SISS__
 
-AS: Applied Statistics. Chiara Seghieri, 20h
+SISS: Statistical Inference for the Social Sciences. Chiara Seghieri, 20h
 - First semester, 20h (14h lectures, 6h practicum), 3 weeks.
 
 > The precise calendar will be published when ready
