@@ -13,7 +13,7 @@ The right-sidebar can be used to navigate pages related to the course, e.g., to 
 
 **Co-lecturer**: (informally) Daniele Licari (daniele.licari@santannapisa.it)
 
-**Teaching Assistant**: Sima Sarv Ahrabi (Sima.SarvAhrabi@santannapisa.it)
+**Teaching Assistant**: (to be confirmed) Sima Sarv Ahrabi (Sima.SarvAhrabi@santannapisa.it)
  
 **Language**: English
 
