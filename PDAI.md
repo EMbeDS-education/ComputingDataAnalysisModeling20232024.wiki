@@ -11,7 +11,8 @@ The right-sidebar can be used to navigate pages related to the course, e.g., to 
 
 **Lecturer**: Andrea Vandin (andrea.vandin@santannapisa.it)
 
-**Former co-lecturer**: Daniele Licari. Daniele co-designed these courses and has been co-lecturer until leaving for a new position20222023 (daniele.licari@santannapisa.it)
+**Former co-lecturer**: Daniele Licari. 
+- Daniele co-designed these courses and has been co-lecturer until leaving Sant'Anna
 
 **Teaching Assistant**: (to be confirmed) Sima Sarv Ahrabi (Sima.SarvAhrabi@santannapisa.it)
  
