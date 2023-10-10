@@ -39,7 +39,7 @@ PDAI: Programming & Data Analytics & AI. Andrea Vandin, 40h
 
 __PDAI 1__
 
-| Class| Day Date | Time  | Topic (may change according to pace of classes)   |   Location |
+| Class| Date | Time  | Topic (may change according to pace of classes)   |   Location |
 |---|---|---|---|---|
 |1 |MON 06/11| 15:00-17:00 2 hours| | Centrale, Aula 3|
 |2 |THU 09/11| 16:00-19:00, 3 hours| | Via Maffi, Aula 4|
