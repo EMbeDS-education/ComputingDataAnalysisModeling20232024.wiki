@@ -38,7 +38,17 @@ PDAI: Programming & Data Analytics & AI. Andrea Vandin, 40h
 
 
 __PDAI 1__
-> The precise calendar will be published when ready
+
+| Class| Day Date | Time  | Topic (may change according to pace of classes)   |   Location |
+|---|---|---|---|---|
+|1 |MON 06/11| 15:00-17:00 2 hours| | Centrale, Aula 3|
+|2 |THU 09/11| 16:00-19:00, 3 hours| | Via Maffi, Aula 4|
+|3 |FRI 17/11| 14:00-17:00, 3 hours| | Via Maffi, Aula 3|
+|4 |MON 20/11| 14:00-17:00, 3 hours| | Centrale, Aula Magna storica|
+|5 |FRI 24/11| 14:00-17:00, 3 hours| | Centrale, Aula 3|
+|6 |MON 27/11| 14:00-17:00, 3 hours| | Centrale, Aula 3|
+|7 |THU 30/11| 14:00-17:00, 3 hours| | Centrale, Aula 3|
+
 
 __PDAI 2__
 > The precise calendar will be published when ready
