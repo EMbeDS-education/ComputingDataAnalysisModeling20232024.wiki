@@ -105,4 +105,4 @@ __SLLD 2__
 | 5 | 14/03/24  | 15:30-18:30  | Feature Screening in Ultra-high Dimension | Chiaromonte | Via Maffi, Aula L'EMbeDS |
 | 6 | 20/03/24  | 15:30-18:30  | Subsampling, Partitioning and Rebalancing | Chiaromonte | Via Maffi, Aula L'EMbeDS |
 | 7 | 21/03/24  | 15:30-18:30  | Reducing, Selecting and Leveraging Structure  | Chiaromonte | Via Maffi, Aula L'EMbeDS |
-| Exam | 30/03/24  | 15:30-18:30  | Project Presentations and Discussion  | Chiaromonte | Via Maffi, Aula L'EMbeDS |
+| Exam | 09/05/24  | 15:30-18:30  | Project Presentations and Discussion  | Chiaromonte | Via Maffi, Aula L'EMbeDS |
