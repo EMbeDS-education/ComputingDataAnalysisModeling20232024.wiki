@@ -22,15 +22,15 @@ SISS: Statistical Inference for the Social Sciences. Chiara Seghieri, 20h
 
 | Class| Date | Time  | Topic    |   Location |
 |---|---|---|---|---|
-|1 |MON 07/11/23| 14:00-17:00|  | Via Maffi, Aula L'EMbeDS|
-|2 |THU 09/11/23| 15:00-17:00|  | Via Maffi, Aula L'EMbeDS|
-|3 |FRI 14/11/23| 15:00-17:00|  | Via Maffi, Aula L'EMbeDS|
-|4 |MON 16/11/23| 15:00-17:00|  | Via Maffi, Aula L'EMbeDS|
-|5 |FRI 23/11/23| 15:00-17:00|  | Via Maffi, Aula L'EMbeDS|
-|6 |MON 28/11/23| 14:00-17:00|  | Via Maffi, Aula L'EMbeDS|
-|7 |THU 04/12/23| 15:00-17:00|  | Via Maffi, Aula L'EMbeDS|
-|8 |THU 07/12/23| 15:00-17:00|  | Via Maffi, Aula L'EMbeDS|
-|9 |THU 11/12/23| 15:00-17:00|  | Via Maffi, Aula L'EMbeDS|
+|1 | 07/11/23| 14:00-17:00|  | Via Maffi, Aula L'EMbeDS|
+|2 | 09/11/23| 15:00-17:00|  | Via Maffi, Aula L'EMbeDS|
+|3 | 14/11/23| 15:00-17:00|  | Via Maffi, Aula L'EMbeDS|
+|4 | 16/11/23| 15:00-17:00|  | Via Maffi, Aula L'EMbeDS|
+|5 | 23/11/23| 15:00-17:00|  | Via Maffi, Aula L'EMbeDS|
+|6 | 28/11/23| 14:00-17:00|  | Via Maffi, Aula L'EMbeDS|
+|7 | 04/12/23| 15:00-17:00|  | Via Maffi, Aula L'EMbeDS|
+|8 | 07/12/23| 15:00-17:00|  | Via Maffi, Aula L'EMbeDS|
+|9 | 11/12/23| 15:00-17:00|  | Via Maffi, Aula L'EMbeDS|
 
 ## __DMPD__
 
