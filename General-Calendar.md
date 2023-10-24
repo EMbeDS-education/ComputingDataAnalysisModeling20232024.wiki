@@ -20,7 +20,17 @@ The general calendar of the courses __is provided below__ (or will be made avail
 SISS: Statistical Inference for the Social Sciences. Chiara Seghieri, 20h
 - First semester, 20h (14h lectures, 6h practicum), 3 weeks.
 
-> The precise calendar will be published when ready
+| Class| Date | Time  | Topic    |   Location |
+|---|---|---|---|---|
+|1 |MON 07/11/23| 14:00-17:00|  | Via Maffi, Aula L'EMbeDS|
+|2 |THU 09/11/23| 15:00-17:00|  | Via Maffi, Aula L'EMbeDS|
+|3 |FRI 14/11/23| 15:00-17:00|  | Via Maffi, Aula L'EMbeDS|
+|4 |MON 16/11/23| 15:00-17:00|  | Via Maffi, Aula L'EMbeDS|
+|5 |FRI 23/11/23| 15:00-17:00|  | Via Maffi, Aula L'EMbeDS|
+|6 |MON 28/11/23| 14:00-17:00|  | Via Maffi, Aula L'EMbeDS|
+|7 |THU 04/12/23| 15:00-17:00|  | Via Maffi, Aula L'EMbeDS|
+|8 |THU 07/12/23| 15:00-17:00|  | Via Maffi, Aula L'EMbeDS|
+|9 |THU 11/12/23| 15:00-17:00|  | Via Maffi, Aula L'EMbeDS|
 
 ## __DMPD__
 
