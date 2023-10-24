@@ -41,13 +41,13 @@ __PDAI 1__
 
 | Class| Date | Time  | Topic (may change according to pace of classes)   |   Location |
 |---|---|---|---|---|
-|1 |MON 06/11| 15:00-17:00 2 hours| Introduction <br> Console I/O & Variables | Centrale, Aula 3|
-|2 |THU 09/11| 16:00-19:00, 3 hours| Data types & operations | Via Maffi, Aula 4|
-|3 |FRI 17/11| 14:00-17:00, 3 hours| Collections & First taste of plots | Via Maffi, Aula 3|
-|4 |MON 20/11| 14:00-17:00, 3 hours| Control statements (if, loops) <br> CSV manipulation of COVID-19 data | Centrale, Aula Magna storica|
-|5 |FRI 24/11| 14:00-17:00, 3 hours| Functions <br> Creation of wordclouds from online news | Centrale, Aula 3|
-|6 |MON 27/11| 14:00-17:00, 3 hours| Modules & Exceptions & OOP <br> Applications to economic ABM models | Centrale, Aula 3|
-|7 |THU 30/11| 14:00-17:00, 3 hours| Brief intro to <br> Advanced libraries for data manipulation (NumPy & Pandas) <br> Application to COVID-19 and Financial data | Centrale, Aula 3|
+|1 |MON 06/11/23| 15:00-17:00 2 hours| Introduction <br> Console I/O & Variables | Centrale, Aula 3|
+|2 |THU 09/11/23| 16:00-19:00, 3 hours| Data types & operations | Via Maffi, Aula 4|
+|3 |FRI 17/11/23| 14:00-17:00, 3 hours| Collections & First taste of plots | Via Maffi, Aula 3|
+|4 |MON 20/11/23| 14:00-17:00, 3 hours| Control statements (if, loops) <br> CSV manipulation of COVID-19 data | Centrale, Aula Magna storica|
+|5 |FRI 24/11/23| 14:00-17:00, 3 hours| Functions <br> Creation of wordclouds from online news | Centrale, Aula 3|
+|6 |MON 27/11/23| 14:00-17:00, 3 hours| Modules & Exceptions & OOP <br> Applications to economic ABM models | Centrale, Aula 3|
+|7 |THU 30/11/23| 14:00-17:00, 3 hours| Brief intro to <br> Advanced libraries for data manipulation (NumPy & Pandas) <br> Application to COVID-19 and Financial data | Centrale, Aula 3|
 
 
 __PDAI 2__
@@ -72,13 +72,27 @@ SLLD: Statistical Learning & Large Data. Francesca Chiaromonte, 40h
 
 
 __SLLD 1__
-> The precise calendar will be published when ready
+
+| Class| Date   | Time  | Topic   | Lecturer   | Location |
+|---|---|---|---|---|---|
+| 1 | 05/02/24  | 16:00-18:00  | Intro, Clustering |    Chiaromonte         | Via Maffi, Aula L'EMbeDS |
+| 2 | 07/02/24  | 15:30-18:30  | Clustering | Chiaromonte           | Via Maffi, Aula L'EMbeDS |
+| 3 | 08/02/24  | 15:30-18:30  | Principal Components | Chiaromonte | Via Maffi, Aula L'EMbeDS |
+| 4 | 14/02/24  | 15:30-18:30  | Classification | Chiaromonte | Via Maffi, Aula L'EMbeDS |
+| 5 | 15/02/24  | 15:30-18:30  | Non-parametrics, Smoothing | Chiaromonte | Via Maffi, Aula L'EMbeDS |
+| 6 | 21/02/24  | 15:30-18:30  | Cross Validation | Chiaromonte | Via Maffi, Aula L'EMbeDS |
+| 7 | 22/02/24  | 15:30-18:30  | Resampling | Chiaromonte | Via Maffi, Aula L'EMbeDS |
 
 
 __SLLD 2__
-> The precise calendar will be published when ready
 
-In addition to the above lecture and practicum sessions, there will be:
-- Two __online sessions__ to discuss work on the projects (TBD)
-- A final __project presentation session__ (TBD) to be held in Aula L'EMbeDS.
-
+| Class| Date   | Time  | Topic   | Lecturer   | Location |
+|---|---|---|---|---|---|
+| 1 | 04/03/24  | 16:00-18:00  | Review Linear and Generalized Linear Models |    Chiaromonte         | Via Maffi, Aula L'EMbeDS |
+| 2 | 06/03/24  | 15:30-18:30  | Ridge and LASSO | Chiaromonte           | Via Maffi, Aula L'EMbeDS |
+| 3 | 07/03/24  | 15:30-18:30  | Feature Selection | Chiaromonte | Via Maffi, Aula L'EMbeDS |
+| 4 | 13/03/24  | 15:30-18:30  | Supervised Dimension Reduction | Chiaromonte | Via Maffi, Aula L'EMbeDS |
+| 5 | 14/03/24  | 15:30-18:30  | Feature Screening in Ultra-high Dimension | Chiaromonte | Via Maffi, Aula L'EMbeDS |
+| 6 | 20/03/24  | 15:30-18:30  | Subsampling, Partitioning and Rebalancing | Chiaromonte | Via Maffi, Aula L'EMbeDS |
+| 7 | 21/03/24  | 15:30-18:30  | Reducing, Selecting and Leveraging Structure  | Chiaromonte | Via Maffi, Aula L'EMbeDS |
+| Exam | 30/03/24  | 15:30-18:30  | Project Presentations and Discussion  | Chiaromonte | Via Maffi, Aula L'EMbeDS |
