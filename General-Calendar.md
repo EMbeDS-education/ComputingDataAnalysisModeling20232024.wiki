@@ -18,19 +18,21 @@ The general calendar of the courses __is provided below__ (or will be made avail
 ## __SISS__
 
 SISS: Statistical Inference for the Social Sciences. Chiara Seghieri, 20h
-- First semester, 20h (14h lectures, 6h practicum), 3 weeks.
+- First semester, 20h (lectures and practicum), 4 weeks.
 
-| Class| Date | Time  | Topic    |   Location |
+This course provides a review of the elements of statistical inference, applied to real-world data. Compared to traditional courses on Statistics, this course provides a practice-oriented approach: the course intends to present statistical methodologies while applying them in the analysis of real-world data, with a particular focus on the interpretation of results.
+
+| Class| Date | Time  | Topic (may change according to pace of classes)     |   Location |
 |---|---|---|---|---|
-|1 | 07/11/23| 14:00-17:00|  | Via Maffi, Aula L'EMbeDS|
-|2 | 09/11/23| 15:00-17:00|  | Via Maffi, Aula L'EMbeDS|
-|3 | 14/11/23| 15:00-17:00|  | Via Maffi, Aula L'EMbeDS|
-|4 | 16/11/23| 15:00-17:00|  | Via Maffi, Aula L'EMbeDS|
-|5 | 23/11/23| 15:00-17:00|  | Via Maffi, Aula L'EMbeDS|
-|6 | 28/11/23| 14:00-17:00|  | Via Maffi, Aula L'EMbeDS|
-|7 | 04/12/23| 15:00-17:00|  | Via Maffi, Aula L'EMbeDS|
-|8 | 07/12/23| 15:00-17:00|  | Via Maffi, Aula L'EMbeDS|
-|9 | 11/12/23| 15:00-17:00|  | Via Maffi, Aula L'EMbeDS|
+|1 | 07/11/23| 14:00-17:00| Fundamentals of Statistical Inference | Via Maffi, Aula 3 L'EMbeDS|
+|2 | 09/11/23| 15:00-17:00| Point Estimates and Confidence Intervals (A)| Via Maffi, Aula 3 L'EMbeDS|
+|3 | 14/11/23| 15:00-17:00| Point Estimates and Confidence Intervals (B)| Via Maffi, Aula 5 DAF|
+|4 | 16/11/23| 15:00-17:00| Point Estimates and Confidence Intervals (C) | Via Maffi, Aula 3 L'EMbeDS|
+|5 | 23/11/23| 15:00-17:00| Hypotheses Testing | Via Maffi, Aula 3 L'EMbeDS|
+|6 | 28/11/23| 14:00-17:00| Linear Regression (A) | Via Maffi, Aula 3 L'EMbeDS|
+|7 | 04/12/23| 15:00-17:00| Linear Regression (B) | Via Maffi, Aula 3 L'EMbeDS|
+|8 | 07/12/23| 15:00-17:00| Generalized Linear Models (A) | Via Maffi, Aula 3 L'EMbeDS|
+|9 | 11/12/23| 15:00-17:00| Generalized Linear Models (B)  | Via Maffi, Aula 3 L'EMbeDS|
 
 ## __DMPD__
 
