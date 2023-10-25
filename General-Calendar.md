@@ -55,7 +55,7 @@ __PDAI 1__
 |---|---|---|---|---|
 |1 |MON 06/11/23| 15:00-17:00 2 hours| Introduction <br> Console I/O & Variables | Centrale, Aula 3|
 |2 |THU 09/11/23| 16:00-19:00, 3 hours| Data types & operations | Via Maffi, Aula 4|
-|3 |FRI 17/11/23| 14:00-17:00, 3 hours| Collections & First taste of plots | Via Maffi, Aula 3|
+|3 |~~FRI 17/11/23~~<br>THU 16/11/23| ~~14:00-17:00~~, 3 hours<br>15:30-18:30| Collections & First taste of plots | ~~Via Maffi, Aula 3~~<br>Centrale, Aula Magna storica|
 |4 |MON 20/11/23| 14:00-17:00, 3 hours| Control statements (if, loops) <br> CSV manipulation of COVID-19 data | Centrale, Aula Magna storica|
 |5 |FRI 24/11/23| 14:00-17:00, 3 hours| Functions <br> Creation of wordclouds from online news | Centrale, Aula 3|
 |6 |MON 27/11/23| 14:00-17:00, 3 hours| Modules & Exceptions & OOP <br> Applications to economic ABM models | Centrale, Aula 3|
