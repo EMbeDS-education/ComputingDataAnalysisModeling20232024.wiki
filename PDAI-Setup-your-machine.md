@@ -3,6 +3,7 @@ You have two options:
 1. install a standalone desktop application for JupyterLab that already includes a Python environment:
 2. manually install Python and Jupyterlab. 
 
+## Do not install anything, use Google Colab (Option 0)
 > You don't need any installation if you only use Colab<br/>
 > Used Jupyter notebooks will be made available with suitable links 
 > - [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/notebooks/intro.ipynb)
