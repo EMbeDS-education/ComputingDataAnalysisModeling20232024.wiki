@@ -19,7 +19,7 @@ To download a jupyter notebook, right-click on the link, and select 'Save link a
     * Assignments: live examples [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/PDAI/jupyter/jupyterNotebooks/assignments/02DataTypesAndOperations_Live.ipynb)
     * Assignments [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/PDAI/jupyter/jupyterNotebooks/assignments/02DataTypesAndOperations_Assignments.ipynb)
 
-* [Results of the Kahoot](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/raw/main/PDAI/kahoot/PDAI1_01.xlsx)
+* [Results of the Kahoot](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/raw/main/PDAI/kahoot/PDAI_M1_2.xlsx)
 
 ### Class 3:
 * Jupyter notebooks: 
