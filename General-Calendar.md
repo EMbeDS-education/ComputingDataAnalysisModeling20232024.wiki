@@ -33,14 +33,6 @@ This course provides a review of the elements of statistical inference, applied 
 |8 | 07/12/23| 15:00-17:00| Generalized Linear Models (A) | Via Maffi, Aula 3 L'EMbeDS|
 |9 | 11/12/23| 15:00-17:00| Generalized Linear Models (B)  | Via Maffi, Aula 3 L'EMbeDS|
 
-## __DMPD__
-
-DMPD: Dynamic models for panel data. Laura Magazzini, 10h
-- Second semester, 10h, 2 weeks.
-
-> The precise calendar will be published when ready
-
-
 ## __PDAI__
 
 PDAI: Programming & Data Analytics & AI. Andrea Vandin, 40h
@@ -107,3 +99,12 @@ __SLLD 2__
 | 6 | 20/03/24  | 15:30-18:30  | Subsampling, Partitioning and Rebalancing | Chiaromonte | Via Maffi, Aula L'EMbeDS |
 | 7 | 21/03/24  | 15:30-18:30  | Reducing, Selecting and Leveraging Structure  | Chiaromonte | Via Maffi, Aula L'EMbeDS |
 | Exam | 09/05/24  | 15:30-18:30  | Project Presentations and Discussion  | Chiaromonte | Via Maffi, Aula L'EMbeDS |
+
+
+## __DMPD__
+
+DMPD: Dynamic models for panel data. Laura Magazzini, 10h
+- Second semester, 10h, 2 weeks.
+
+> The precise calendar will be published when ready
+
