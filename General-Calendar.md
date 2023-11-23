@@ -30,8 +30,8 @@ This course provides a review of the elements of statistical inference, applied 
 |5 | 23/11/23| 15:00-17:00| Hypotheses Testing | Via Maffi, Aula 3 L'EMbeDS|
 |6 | 28/11/23| 14:00-17:00| Linear Regression (A) | Via Maffi, Aula 3 L'EMbeDS|
 |7 | 04/12/23| 15:00-17:00| Linear Regression (B) | Via Maffi, Aula 3 L'EMbeDS|
-|8 | 07/12/23| 15:00-17:00| Generalized Linear Models (A) | Via Maffi, Aula 3 L'EMbeDS|
-|9 | 11/12/23| 15:00-17:00| Generalized Linear Models (B)  | Via Maffi, Aula 3 L'EMbeDS|
+|8 | 11/12/23| 15:00-17:00| Generalized Linear Models (A) | Via Maffi, Aula 3 L'EMbeDS|
+|9 | 12/12/23| 15:00-17:00| Generalized Linear Models (B)  | Via Maffi, Aula 3 L'EMbeDS|
 
 ## __PDAI__
 
