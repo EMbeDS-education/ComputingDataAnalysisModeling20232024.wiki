@@ -43,15 +43,12 @@ To download a jupyter notebook, right-click on the link, and select 'Save link a
 * Jupyter notebooks: 
     * [Functions](https://raw.githubusercontent.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/main/PDAI/jupyter/jupyterNotebooks/05Functions.ipynb) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/PDAI/jupyter/jupyterNotebooks/05Functions.ipynb)
-    * [Creation of word clouds for COVID-related online news](https://raw.githubusercontent.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/main/PDAI/jupyter/jupyterNotebooks/05WordCloudCovid.ipynb) 
+    * [Creation of word clouds for online news](https://raw.githubusercontent.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/main/PDAI/jupyter/jupyterNotebooks/05WordCloudCovid.ipynb) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/PDAI/jupyter/jupyterNotebooks/05WordCloudCovid.ipynb)
-    * Created or modified in class
-        * [Functions](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/raw/main/PDAI/jupyter/jupyterNotebooks/in_class_05Functions.ipynb) 
-    <!--     * [Creation of word clouds for COVID-related online news](https://raw.githubusercontent.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/main/PDAI/jupyter/jupyterNotebooks/in_class_05WordCloudCovid.ipynb) -->
     * Assignments [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/PDAI/jupyter/jupyterNotebooks/assignments/05Functions_Assignments.ipynb)
     * Cool Assignment :sunglasses: : Reviews of The CaPythonE Restaurant [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/PDAI/jupyter/jupyterNotebooks/assignments/05Functions_TheCaPythone_Assignments.ipynb)
        - We suggest you to do the first 2 or 3 assignments from the first set, then focus on this with our live help, then complete the others at home
-* [Results of the Kahoot](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/raw/main/PDAI/kahoot/PDAI1_04.xlsx)
+* [Results of the Kahoot](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/raw/main/PDAI/kahoot/PDAI_M1_5.xlsx)
 
 ### Class 6:
 * Jupyter notebooks: 
