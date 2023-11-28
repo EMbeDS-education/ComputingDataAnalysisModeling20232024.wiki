@@ -31,7 +31,7 @@ This course provides a review of the elements of statistical inference, applied 
 |6 | 28/11/23| 14:00-17:00| Linear Regression (A) | Via Maffi, Aula 3 L'EMbeDS|
 |7 | 04/12/23| 15:00-17:00| Linear Regression (B) | Via Maffi, Aula 3 L'EMbeDS|
 |8 | 11/12/23| 15:00-17:00| Generalized Linear Models (A) | Via Maffi, Aula 3 L'EMbeDS|
-|9 | 12/12/23| 15:00-17:00| Generalized Linear Models (B)  | Via Maffi, Aula 3 L'EMbeDS|
+|9 | 12/12/23| 15:00-17:00| Generalized Linear Models (B)  | Via Maffi, Aula 4 DAF|
 
 ## __PDAI__
 
