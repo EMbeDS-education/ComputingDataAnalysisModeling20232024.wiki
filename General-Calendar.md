@@ -58,7 +58,7 @@ __PDAI 2__
 | Class| Date | Time  | Topic (may change according to pace of classes)   |   Location |
 |---|---|---|---|---|
 |1|Mon 05/02/24|  14:00-16:00|Intro & Libraries for Data Manipulation (NumPy)|Via Maffi, Aula L'EMbeDS|
-|2|Fri 09/02/24|  14:00-16:00|Libraries for Data Manipulation (Pandas 1)|Via Maffi, Aula L'EMbeDS|
+|2|Fri 09/02/24|  14:00-16:00|Libraries for Data Manipulation (Pandas 1) &<br> Application to financial and COVID data |Via Maffi, Aula L'EMbeDS|
 |3|Mon 12/02/24|  14:00-17:00|Libraries for Data Manipulation (Pandas 2) &<br> EDA on Titanic & Assignments|Via Maffi, Aula L'EMbeDS|
 |4|Fri 16/02/24|  14:00-17:00|Pre-processing & EDA & Project work|Via Maffi, Aula L'EMbeDS|
 |5|Mon 19/02/24|  14:00-17:00|Unsupervised ML & Project work |Via Maffi, Aula L'EMbeDS|
