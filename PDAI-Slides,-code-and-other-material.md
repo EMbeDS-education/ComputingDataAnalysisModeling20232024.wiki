@@ -63,7 +63,7 @@ To download a jupyter notebook, right-click on the link, and select 'Save link a
     * Created or modified in class
         * [Modules, Exceptions, and Object-oriented Programming and applications to betting markets](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/raw/main/PDAI/jupyter/jupyterNotebooks/in_class_06ModulesExceptionsAndOOP.ipynb) 
     * Assignments [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/PDAI/jupyter/jupyterNotebooks/assignments/06ModulesExceptionsAndOOP_Assignments.ipynb)
-* [Results of the Kahoot](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/raw/main/PDAI/kahoot/PDAI1_05.xlsx)
+* [Results of the Kahoot](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/raw/main/PDAI/kahoot/PDAI_M1_6.xlsx)
 
 ### Class 7:
 * Jupyter notebooks: 
@@ -73,7 +73,7 @@ To download a jupyter notebook, right-click on the link, and select 'Save link a
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/PDAI/jupyter/jupyterNotebooks/07NumPy_Pandas.ipynb)
     * Created or modified in class
         * [Advanced Libraries for data manipulation/visualization. NumPy & Pandas](https://raw.githubusercontent.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/main/PDAI/jupyter/jupyterNotebooks/in_class_07NumPy_Pandas.ipynb) 
-* [Results of the Kahoot](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/raw/main/PDAI/kahoot/PDAI1_06.xlsx)
+* [Results of the Kahoot](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/raw/main/PDAI/kahoot/PDAI_M1_7.xlsx)
     
 <!--  * Assignments [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/PDAI/jupyter/jupyterNotebooks/assignments/07NumPy_Pandas_Assignments.ipynb)-->
 ---
