@@ -4,7 +4,7 @@ Please use the right-sidebar to navigate the pages of interest.
 
 **Instructors**: 
 - Chiara Seghieri (chiara.seghieri@santannapisa.it), 
-- TDB
+- Costanza Tortu
  
 **Language**: Italian
 
