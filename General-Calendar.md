@@ -106,5 +106,17 @@ __SLLD 2__
 DMPD: Dynamic models for panel data. Laura Magazzini, 10h
 - Second semester, 10h, 2 weeks.
 
-> The precise calendar will be published when ready
+__TO BE MODIFIED__
+| Class| Date | Time  | Topic (may change according to pace of classes)     |   Location |
+|---|---|---|---|---|
+|1 | 07/11/23| 14:00-17:00| Fundamentals of Statistical Inference | Via Maffi, Aula 3 L'EMbeDS|
+|2 | 09/11/23| 15:00-17:00| Point Estimates and Confidence Intervals (A)| Via Maffi, Aula 3 L'EMbeDS|
+|3 | 14/11/23| 15:00-17:00| Point Estimates and Confidence Intervals (B)| Via Maffi, Aula 3 L'EMbeDS|
+|4 | 16/11/23| 15:00-17:00| Point Estimates and Confidence Intervals (C) | Via Maffi, Aula 2 DAF|
+|5 | 23/11/23| 15:00-17:00| Hypotheses Testing | Via Maffi, Aula 3 L'EMbeDS|
+|6 | 28/11/23| 14:00-17:00| Linear Regression (A) | Via Maffi, Aula 3 L'EMbeDS|
+|7 | 04/12/23| 15:00-17:00| Linear Regression (B) | Via Maffi, Aula 3 L'EMbeDS|
+|8 | 11/12/23| 15:00-17:00| Generalized Linear Models (A) | Via Maffi, Aula 3 L'EMbeDS|
+|9 | 12/12/23| 15:00-17:00| Generalized Linear Models (B)  | Via Maffi, Aula 4 DAF|
+
 
