@@ -2,4 +2,4 @@
 
 ***
 
-[__TO BE COMPLETED__](DMPD/README.md)
+[__TO BE COMPLETED__](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/raw/main/DMPD/README.md)
