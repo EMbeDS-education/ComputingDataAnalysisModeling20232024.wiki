@@ -11,6 +11,8 @@ The right-sidebar can be used to navigate pages related to the course, e.g., to 
 **Instructor**: Francesca Chiaromonte (francesca.chiaromonte@santannapisa.it)
 
 **Practicum coordinator**: Simone Tonini (simone.tonini@santannapisa.it)
+
+**Course referent**: Giovanni Stivella (giovanni.stivella@santannapisa.it)
  
 **Language**: English
 
