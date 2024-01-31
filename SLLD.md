@@ -10,11 +10,11 @@ The right-sidebar can be used to navigate pages related to the course, e.g., to 
 
 **Instructor**: Francesca Chiaromonte (francesca.chiaromonte@santannapisa.it)
 
-**Practicum coordinators**: TBD
+**Practicum coordinators**: Simone Tonini (simone.tonini@santannapisa.it)
  
 **Language**: English
 
-**Duration**: Module 1 20h, TBD February – March, 2024; Module 2 20h, TBD March, 2024.
+**Duration**: Module 1 20h (February 5 to 22, 2024); Module 2 20h (March 4 to 21, 2024).
 
 **Description**: This course will introduce the students to various aspects of contemporary Statistical Learning, with a particular focus on approaches for the analysis of large, complex datasets. The content will be organized in two Modules, and will include topics selected from the following areas: 
 
@@ -36,7 +36,7 @@ The right-sidebar can be used to navigate pages related to the course, e.g., to 
 Compared to traditional courses on multivariate statistics, regression and linear/generalized linear models, the focus will be on analyzing actual datasets of interest to the students through projects and Practicum sessions associated to each lecture. 
 
 **Materials**: Our main reference texts will be 
-- _An Introduction to Statistical Learning – with Applications in R_ (James, Witten, Hastie, Tibshirani; Springer 1st ed. 2013, 2nd ed. 2021). Copies of the book are available at the SSSA library, but you can download pdf versions from the site https://www.statlearning.com/ (scroll to the bottom). In the website you can also find a python-based version of the book. For those who may be interested, the 2nd edition of the book, comprising additional topics and materials is available through the same site. There are also numerous publicly available MOOC materials associated with the textbook, some from the authors themselves, see for instance: 
+- _An Introduction to Statistical Learning – with Applications in R_ (James, Witten, Hastie, Tibshirani; Springer 1st ed. 2013, 2nd ed. 2021). Copies of the book are available at the SSSA library, but you can download pdf versions of both the 1st and the 2nd editions, which comprises additional topics and materials, from the site https://www.statlearning.com/ (scroll to the bottom). At the site you can also find a python-based version of the book. There are also numerous publicly available MOOC materials associated with the textbook, some from the authors themselves, see for instance: 
   * http://www-bcf.usc.edu/~gareth/ISL/
   * http://www.r-bloggers.com/in-depth-introduction-to-machine-learning-in-15-hours-of-expert-videos/   
   * https://www.r-bloggers.com/in-depth-introduction-to-machine-learning-in-15-hours-of-expert-videos/ 
@@ -56,8 +56,8 @@ Slides and other support materials for the course will be made available through
 
 _Note 1: projects can be individual, or group-based, depending on interests and background of the students attending each module. Details will be determined and groups will be formed at the beginning of the course._
 
-_Note 2: Students attending only Module 1 or only Module 2 will still present their projects and hand in their written reports during a joint session to be scheduled at the end of Module 2 or slightly thereafter._ 
+_Note 2: Students attending only Module 1 or only Module 2 will still present their projects and hand in their written reports during a joint session to be scheduled after the end of both modules (likely in May)._ 
 
 **Attendance**: The course will be offered in person (see rooms specified in the general calendar), possibly with an option for remote attendance through WebEx or Teams for students who may not be able to participate in person. Details on remote attendance will also be determined and announced at the beginning of the course. Allievi Ordinari of Scuola Superiore Sant'Anna are required to attend in person, if not explicitly justified (e.g., Allievi abroad participating to the ERASMUS project).  
 
-**Prerequisites**: A working knowledge of basic statistical inference procedures (point estimation, confidence intervals, testing) and linear and generalized linear models. Such a working knowledge can be obtained, or refreshed, through the course Applied Statistics offered by Chiara Seghieri. 
+**Prerequisites**: A working knowledge of basic statistical inference procedures (point estimation, confidence intervals, testing) and linear and generalized linear models. Such a working knowledge can be obtained, or refreshed, through the SISS course offered by Chiara Seghieri. 
