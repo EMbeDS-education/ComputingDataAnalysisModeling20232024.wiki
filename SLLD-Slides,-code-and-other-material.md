@@ -60,9 +60,10 @@ _Note_: Materials for each Practicum will be updated and uploaded right before t
 ### Oral Presentations Sessions
 ### Thur May 09, 2024, 3:30pm onward, L'EMbeDS Lab (Aula 3, Via Maffi) (_TENTATIVE_)
 
-1. Group: Name Surname, Name Surname, Name Surname (e.g., SSSA Allievi). Modules covered (SLLD 1 and/or SLLD 2). [Presentation Title](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/projects/file_name.pdf)
-2. Group: Name Surname, Name Surname, Name Surname (e.g., PhD Students AI & Society). Modules covered (SLLD 1 and/or SLLD 2). [Presentation Title](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/projects/file_name.pdf)
-3. Group: Name Surname, Name Surname, Name Surname (e.g., PhD Students Economics). Modules covered (SLLD 1 and/or SLLD 2). [Presentation Title](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/projects/file_name.pdf)
+1. Group: Name Surname, Name Surname, Name Surname (e.g., SSSA Allievi). Modules covered (SLLD 1 and/or SLLD 2). [Presentation](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/projects/file_name.pdf).
+2. Group: Name Surname, Name Surname, Name Surname (e.g., PhD Students AI & Society). Modules covered (SLLD 1 and/or SLLD 2). [Presentation](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/projects/file_name.pdf).
+3. Group: Name Surname, Name Surname, Name Surname (e.g., PhD Students Economics). Modules covered (SLLD 1 and/or SLLD 2). [Presentation](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/projects/file_name.pdf).
+
 ... etc.
 
 **Instructions for Oral Presentations**
@@ -82,9 +83,10 @@ _Some parameters_:
 ### Written Reports 
 ### Due date: Mon May 20, 2024 (_TENTATIVE_)
 
-1. Group: Name Surname, Name Surname, Name Surname (e.g., SSSA Allievi). Modules covered (SLLD 1 and/or SLLD 2). [Report Title](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/reports/file_name.pdf)
-2. Group: Name Surname, Name Surname, Name Surname (e.g., PhD Students AI & Society). Modules covered (SLLD 1 and/or SLLD 2). [Report Title](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/reports/file_name.pdf)
-3. Group: Name Surname, Name Surname, Name Surname (e.g., PhD Students Economics). Modules covered (SLLD 1 and/or SLLD 2). [Report Title](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/reports/file_name.pdf)
+1. Group: Name Surname, Name Surname, Name Surname (e.g., SSSA Allievi). Modules covered (SLLD 1 and/or SLLD 2). [Report](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/reports/file_name.pdf).
+2. Group: Name Surname, Name Surname, Name Surname (e.g., PhD Students AI & Society). Modules covered (SLLD 1 and/or SLLD 2). [Report](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/reports/file_name.pdf).
+3. Group: Name Surname, Name Surname, Name Surname (e.g., PhD Students Economics). Modules covered (SLLD 1 and/or SLLD 2). [Report](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/reports/file_name.pdf).
+
 ... etc.
 
 **Instructions for Written Reports**
