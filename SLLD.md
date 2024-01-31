@@ -10,7 +10,7 @@ The right-sidebar can be used to navigate pages related to the course, e.g., to 
 
 **Instructor**: Francesca Chiaromonte (francesca.chiaromonte@santannapisa.it)
 
-**Practicum coordinators**: Simone Tonini (simone.tonini@santannapisa.it)
+**Practicum coordinator**: Simone Tonini (simone.tonini@santannapisa.it)
  
 **Language**: English
 
