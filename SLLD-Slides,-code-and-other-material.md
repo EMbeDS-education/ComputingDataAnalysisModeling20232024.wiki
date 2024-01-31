@@ -57,7 +57,7 @@ _Note_: Materials for each Practicum will be updated and uploaded right before t
 
 ---
 ## Projects
-### Oral Presentations Sessions
+### Oral Presentations Session
 ### Thur May 09, 2024, 3:30pm onward, L'EMbeDS Lab (Aula 3, Via Maffi) (_TENTATIVE_)
 
 1. Group: Name Surname, Name Surname, Name Surname (e.g., SSSA Allievi). Modules covered (SLLD 1 and/or SLLD 2). [Presentation](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/projects/file_name.pdf).
