@@ -63,8 +63,8 @@ __PDAI 2__
 |4|Fri 16/02/24|  14:00-17:00|Pre-processing & EDA & Project work|Via Maffi, Aula L'EMbeDS|
 |5|Mon 19/02/24|  14:00-17:00|Unsupervised ML & Project work |Via Maffi, Aula L'EMbeDS|
 |6|Fri 23/02/24|  14:00-17:00|Supervised ML & Project work    |Via Maffi, Aula L'EMbeDS|
-|7|Mon 26/02/24|  14:00-16:00|Research-driven 1: Process-oriented Data Science |Via Maffi, Aula L'EMbeDS|
-|8|Wed 28/02/24|  14:00-16:00|Research-driven 2: ...|Via Maffi, Aula L'EMbeDS|
+|7|Mon 26/02/24|  14:00-16:00|Research-driven 1: KNIME Graphical Programming Language |Via Maffi, Aula L'EMbeDS|
+|8|Wed 28/02/24|  14:00-16:00|Research-driven 2: Process-oriented Data Science |Via Maffi, Aula L'EMbeDS|
  
 
 ## __SLLD__
