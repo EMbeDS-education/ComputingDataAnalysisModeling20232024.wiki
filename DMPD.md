@@ -6,7 +6,7 @@ Homepage of course Dynamic models for panel data
 
 **Duration**: 10h, Spring, 2024.
 
-*Description**: The course aims at providing students advanced econometric tool for the empirical analysis of dynamic panel data models. The study of microeconomic dynamics is one of the main advantages related to the availability of repeated observations over time. Theoretical development of the methods will be complemented by the discussion of empirical analysis on real data. 
+**Description**: The course aims at providing students advanced econometric tool for the empirical analysis of dynamic panel data models. The study of microeconomic dynamics is one of the main advantages related to the availability of repeated observations over time. Theoretical development of the methods will be complemented by the discussion of empirical analysis on real data. 
 At the end of the course, the students are expected to be able to carry out their own analysis of dynamic models for panel data.
 
 *Course outline*
