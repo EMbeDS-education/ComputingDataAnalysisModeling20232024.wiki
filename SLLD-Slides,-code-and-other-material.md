@@ -60,7 +60,10 @@ _Note_: Materials for each Practicum will be updated and uploaded right before t
 ### Oral Presentations Session
 ### Thur May 09, 2024, 3:30pm onward, L'EMbeDS Lab (Aula 3, Via Maffi) (_TENTATIVE_)
 
-1. Group: Name Surname, Name Surname, Name Surname (e.g., SSSA Allievi). Modules covered (SLLD 1 and/or SLLD 2). [Presentation](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/projects/file_name.pdf).
+1. Group: Suqi Chen, Giovanni Stivella (SSSA Allievi). SLLD 1 and SLLD 2. [A study of US election results based on demographic characteristics](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/projects/file_name.pdf).
+1. Group: Alessandro Valfré (SSSA Allievo), Chiara Marino (UniPi). SLLD 1 and SLLD 2. [Populism On The Rise: Micro Analysis of Italian Election Results (2018 - 2019)](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/projects/file_name.pdf)
+1. Group: Antonio Ciociola, Antonio Salvalaggio, Emanuele Rossi (SSSA Allievi). SLLD 1 and SLLD 2. [Analysis on the popularity of songs on Spotify](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/projects/file_name.pdf).
+
 2. Group: Name Surname, Name Surname, Name Surname (e.g., PhD Students AI & Society). Modules covered (SLLD 1 and/or SLLD 2). [Presentation](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/projects/file_name.pdf).
 3. Group: Name Surname, Name Surname, Name Surname (e.g., PhD Students Economics). Modules covered (SLLD 1 and/or SLLD 2). [Presentation](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/projects/file_name.pdf).
 
