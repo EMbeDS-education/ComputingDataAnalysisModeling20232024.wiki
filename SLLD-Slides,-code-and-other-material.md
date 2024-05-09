@@ -63,14 +63,15 @@ _Note_: Materials for each Practicum will be updated and uploaded right before t
 1. Group: Suqi Chen, Giovanni Stivella (SSSA Allievi). SLLD 1 and SLLD 2. [A study of US election results based on demographic characteristics](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/projects/Chen_Stivella.pdf).
 2. Group: Alessandro Valfré (SSSA Allievo), Chiara Marino (UniPi). SLLD 1 and SLLD 2. [Populism On The Rise: Micro Analysis of Italian Election Results (2018 - 2019)](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/projects/Marino_Valfre.pdf)
 3. Group: Antonio Ciociola, Antonio Salvalaggio, Emanuele Rossi (SSSA Allievi). SLLD 1 and SLLD 2. [Analysis on the popularity of songs on Spotify](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/projects/Ciociola_Rossi_Salvalaggio.pdf).
-4. Group: Maurilio Menduni De Rossi, Lucia D’Amore (SSSA Allievi). SLLD 1. [A longitudinal study of behavioral consequences of Early Life Stress in rats](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/projects/DAmore_DeRossi.pdf).
-5. Group: Davide Bacigalupi, Pietro Pianini (SSSA Allievi). SLLD 2. [Bankruptcy prediction using Taiwanese data](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/projects/Bacigalupi_Pianini.pdf).
+4. Group: Giulio Lanza, Giaime Paolo Pes  (SSSA Allievi). SLLD 1. [Classifiers for SPAM detection](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/projects/Lanza_Pes.pdf).
+5. Group: Maurilio Menduni De Rossi, Lucia D’Amore(SSSA Allievi). SLLD 1. [A longitudinal study of behavioral consequences of Early Life Stress in rats](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/projects/DAmore_DeRossi.pdf).
+6. Group: Davide Bacigalupi, Pietro Pianini (SSSA Allievi). SLLD 2. [Bankruptcy prediction using Taiwanese data](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/projects/Bacigalupi_Pianini.pdf).
 
-6. Group: Davide Testa (PhD Student AI). SLLD 1 and SLLD 2. [Unveiling Word Meaning: A statistical study on primitive semantic features](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/projects/Testa.pdf).
-7. Group: Tobias Recha, Geon Kang (PhD Students Agro-Bio Diversity). SLLD 1 and SLLD 2. [Analysis of sorghum varieties  based on phenotype and genotype](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/projects/Kang_Recha.pdf).
-8. Group: Saverio Barabuffi (Post-doctoral Student). SLLD 1 and SLLD 2. [Study on quality of patents](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/projects/Barabuffi.pdf).
+7. Group: Davide Testa (PhD Student AI). SLLD 1 and SLLD 2. [Unveiling Word Meaning: A statistical study on primitive semantic features](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/projects/Testa.pdf).
+8. Group: Tobias Recha, Geon Kang (PhD Students Agro-Bio Diversity). SLLD 1 and SLLD 2. [Analysis of sorghum varieties  based on phenotype and genotype](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/projects/Kang_Recha.pdf).
+9. Group: Saverio Barabuffi (Post-doctoral Student). SLLD 1 and SLLD 2. [Study on quality of patents](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/projects/Barabuffi.pdf).
 
-9. Group: Claudio Mazzi (PhD Student AI for Society). SLLD 1 and SLLD 2. [Identification and classification of Non-Communicable diseases](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/projects/file_name.pdf). TO BE PRESENTED AT A LATER DATE.
+10. Group: Claudio Mazzi (PhD Student AI for Society). SLLD 1 and SLLD 2. [Identification and classification of Non-Communicable diseases](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/projects/file_name.pdf). TO BE PRESENTED AT A LATER DATE.
 
 
 **Instructions for Oral Presentations**
