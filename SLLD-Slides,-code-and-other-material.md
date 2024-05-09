@@ -62,7 +62,7 @@ _Note_: Materials for each Practicum will be updated and uploaded right before t
 
 1. Group: Suqi Chen, Giovanni Stivella (SSSA Allievi). SLLD 1 and SLLD 2. [A study of US election results based on demographic characteristics](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/projects/Chen_Stivella.pdf).
 2. Group: Alessandro Valfré (SSSA Allievo), Chiara Marino (UniPi). SLLD 1 and SLLD 2. [Populism On The Rise: Micro Analysis of Italian Election Results (2018 - 2019)](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/projects/Marino_Valfre.pdf)
-3. Group: Antonio Ciociola, Antonio Salvalaggio, Emanuele Rossi (SSSA Allievi). SLLD 1 and SLLD 2. [Analysis on the popularity of songs on Spotify](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/projects/file_name.pdf).
+3. Group: Antonio Ciociola, Antonio Salvalaggio, Emanuele Rossi (SSSA Allievi). SLLD 1 and SLLD 2. [Analysis on the popularity of songs on Spotify](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/projects/Ciociola_Rossi_Salvalaggio.pdf).
 4. Group: Maurilio Menduni De Rossi, Lucia D’Amore (SSSA Allievi). SLLD 1. [A longitudinal study of behavioral consequences of Early Life Stress in rats](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/projects/DAmore_DeRossi.pdf).
 5. Group: Davide Bacigalupi, Pietro Pianini (SSSA Allievi). SLLD 2. [Bankruptcy prediction using Taiwanese data](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/projects/Bacigalupi_Pianini.pdf).
 
