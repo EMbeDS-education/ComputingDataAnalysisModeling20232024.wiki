@@ -1,13 +1,11 @@
 # ACADEMIC YEAR 2023/2024
 
-Slides and further material
-1. Titolo prima lezione o parte (per esempio Introduction)
-   * [Slides](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/DMPD/notes/IIntro.pdf)
-   * Code: Monte Carlo simulation to evaluate the small sample properties of GMM estimation applied to dynamic panel data models
-       - [R file](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/DMPD/codes/SimMC_OLS_FE_IV.R)
-       - [Stata file](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/DMPD/codes/SimMC_OLS_FE_IV.do)
-1. Titolo seconda lezione o parte
-   * [Slides](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/DMPD/notes/IIntro.pdf)
-   * Code: Monte Carlo simulation to evaluate the small sample properties of GMM estimation applied to dynamic panel data models
-       - [R file](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/DMPD/codes/SimMC_OLS_FE_IV.R)
-       - [Stata file](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/DMPD/codes/SimMC_OLS_FE_IV.do)
+Slides 
+1. [Introduction](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/DMPD/notes/IIntro.pdf)
+1. [GMM estimation in a cross-sectional framework](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/DMPD/notes/DynPanel.pdf)
+1. [Estimation of dynamic panel data models](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/DMPD/notes/TheoryGMM_CrpssSection.pdf)
+
+Further materials
+Code: Monte Carlo simulation to evaluate the small sample properties of GMM estimation applied to dynamic panel data models
+  * [R file](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/DMPD/codes/SimMC_OLS_FE_IV.R)
+  * [Stata file](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/DMPD/codes/SimMC_OLS_FE_IV.do)
