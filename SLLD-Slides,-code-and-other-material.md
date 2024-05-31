@@ -58,7 +58,7 @@ _Note_: Materials for each Practicum will be updated and uploaded right before t
 ---
 ## Projects
 ### Oral Presentations Session
-### Thur May 09, 2024, 3:30pm onward, L'EMbeDS Lab (Aula 3, Via Maffi) (_TENTATIVE_)
+### Thur May 09, 2024, 3:30pm onward, L'EMbeDS Lab (Aula 3, Via Maffi) 
 
 1. Group: Suqi Chen, Giovanni Stivella (SSSA Allievi). SLLD 1 and SLLD 2. [A study of US election results based on demographic characteristics](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/projects/Chen_Stivella.pdf).
 2. Group: Alessandro Valfré (SSSA Allievo), Chiara Marino (UniPi). SLLD 1 and SLLD 2. [Populism On The Rise: Micro Analysis of Italian Election Results (2018 - 2019)](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/projects/Marino_Valfre.pdf)
@@ -71,7 +71,7 @@ _Note_: Materials for each Practicum will be updated and uploaded right before t
 8. Group: Tobias Recha, Geon Kang (PhD Students Agro-Bio Diversity). SLLD 1 and SLLD 2. [Analysis of sorghum varieties  based on phenotype and genotype](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/projects/Kang_Recha.pdf).
 9. Group: Saverio Barabuffi (Post-doctoral Student). SLLD 1 and SLLD 2. [Study on quality of patents](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/projects/Barabuffi.pdf).
 
-10. Group: Claudio Mazzi (PhD Student AI for Society). SLLD 1 and SLLD 2. [Identification and classification of Non-Communicable diseases](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/projects/file_name.pdf). TO BE PRESENTED AT A LATER DATE.
+10. Group: Claudio Mazzi (PhD Student AI for Society). SLLD 1 and SLLD 2. [Classification algorithms in healthcare data](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/projects/Mazzi.pdf). Presented on May 29, 2024.
 
 
 **Instructions for Oral Presentations**
@@ -89,13 +89,21 @@ _Some parameters_:
 * Rehearse your presentation to make sure that it fits in the allotted time (and, if you are working in a group, that the transitions between members are smooth).
 
 ### Written Reports 
-### Due date: Mon May 20, 2024 (_TENTATIVE_)
+### Due date: Mon May 20, 2024 
 
-1. Group: Name Surname, Name Surname, Name Surname (e.g., SSSA Allievi). Modules covered (SLLD 1 and/or SLLD 2). [Report](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/reports/file_name.pdf).
-2. Group: Name Surname, Name Surname, Name Surname (e.g., PhD Students AI & Society). Modules covered (SLLD 1 and/or SLLD 2). [Report](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/reports/file_name.pdf).
-3. Group: Name Surname, Name Surname, Name Surname (e.g., PhD Students Economics). Modules covered (SLLD 1 and/or SLLD 2). [Report](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/reports/file_name.pdf).
+1. Group: Suqi Chen, Giovanni Stivella (SSSA Allievi). SLLD 1 and SLLD 2. [Report](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/reports/report_Chen_Stivella.pdf).
+2. Group: Alessandro Valfré (SSSA Allievo), Chiara Marino (UniPi). SLLD 1 and SLLD 2. [Report](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/reports/report_Valfrè_Marino.pdf).
+3. Group: Antonio Ciociola, Antonio Salvalaggio, Emanuele Rossi (SSSA Allievi). SLLD 1 and SLLD 2. [Report](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/reports/report_Ciociola_Rossi_Salvalaggio.pdf).
+4. Group: Giulio Lanza, Giaime Paolo Pes  (SSSA Allievi). SLLD 1. [Report](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/reports/report_Lanza_Pes.pdf).
+5. Group: Maurilio Menduni De Rossi, Lucia D’Amore(SSSA Allievi). SLLD 1. [Report](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/reports/report_MenduiniDeRossi_DAmore.pdf).
+6. Group: Davide Bacigalupi, Pietro Pianini (SSSA Allievi). SLLD 2. [Report](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/reports/report_Bacigalupi_Pianini.pdf).
 
-... etc.
+7. Group: Davide Testa (PhD Student AI). SLLD 1 and SLLD 2. [Report](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/reports/file_name.pdf).
+8. Group: Tobias Recha, Geon Kang (PhD Students Agro-Bio Diversity). SLLD 1 and SLLD 2. [Report](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/reports/report_Recha_Kang.pdf).
+9. Group: Saverio Barabuffi (Post-doctoral Student). SLLD 1 and SLLD 2. [Report](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/reports/file_name.pdf).
+
+10. Group: Claudio Mazzi (PhD Student AI for Society). SLLD 1 and SLLD 2. [Report](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/reports/report_Mazzi.pdf). Submitted on May 29, 2024.
+
 
 **Instructions for Written Reports**
 
