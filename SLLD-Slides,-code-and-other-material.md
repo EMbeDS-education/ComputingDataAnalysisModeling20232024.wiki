@@ -98,7 +98,7 @@ _Some parameters_:
 5. Group: Maurilio Menduni De Rossi, Lucia D’Amore(SSSA Allievi). SLLD 1. [Report](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/reports/report_MenduiniDeRossi_DAmore.pdf).
 6. Group: Davide Bacigalupi, Pietro Pianini (SSSA Allievi). SLLD 2. [Report](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/reports/report_Bacigalupi_Pianini.pdf).
 
-7. Group: Davide Testa (PhD Student AI). SLLD 1 and SLLD 2. [Report](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/reports/file_name.pdf).
+7. Group: Davide Testa (PhD Student AI). SLLD 1 and SLLD 2. [Report](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/reports/report_Testa.pdf).
 8. Group: Tobias Recha, Geon Kang (PhD Students Agro-Bio Diversity). SLLD 1 and SLLD 2. [Report](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/reports/report_Recha_Kang.pdf).
 9. Group: Saverio Barabuffi (Post-doctoral Student). SLLD 1 and SLLD 2. [Report](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/SLLD/reports/file_name.pdf).
 
