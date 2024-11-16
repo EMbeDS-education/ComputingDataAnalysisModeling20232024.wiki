@@ -14,8 +14,6 @@ To download a jupyter notebook, right-click on the link, and select 'Save link a
 * Jupyter notebooks: 
     * [Data types and operations](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/raw/main/PDAI/jupyter/jupyterNotebooks/02DataTypesAndOperations.ipynb) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/PDAI/jupyter/jupyterNotebooks/02DataTypesAndOperations.ipynb)
-    * Created or modified in class
-        * [Data types and operations](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/raw/main/PDAI/jupyter/jupyterNotebooks/in_class_02DataTypesAndOperations.ipynb)
     * Assignments: live examples [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/PDAI/jupyter/jupyterNotebooks/assignments/02DataTypesAndOperations_Live.ipynb)
     * Assignments [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/PDAI/jupyter/jupyterNotebooks/assignments/02DataTypesAndOperations_Assignments.ipynb)
 
@@ -25,9 +23,7 @@ To download a jupyter notebook, right-click on the link, and select 'Save link a
 * Jupyter notebooks: 
     * [Collections and first taste of plots](https://raw.githubusercontent.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/main/PDAI/jupyter/jupyterNotebooks/03Collections.ipynb) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/PDAI/jupyter/jupyterNotebooks/03Collections.ipynb)
-    * Created or modified in class
-        * [Collections and first taste of plots](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/raw/main/PDAI/jupyter/jupyterNotebooks/in_class_03Collections.ipynb)
-    * Assignments [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/PDAI/jupyter/jupyterNotebooks/assignments/03Collections_Assignments.ipynb)
+    * [Assignments](https://raw.githubusercontent.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/main/PDAI/jupyter/jupyterNotebooks/assignments/03Collections_Assignments.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20232024/blob/main/PDAI/jupyter/jupyterNotebooks/assignments/03Collections_Assignments.ipynb)
 * [Results of the Kahoot](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/raw/main/PDAI/kahoot/PDAI_M1_3.xlsx)
 
 ### Class 4:
